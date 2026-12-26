@@ -1,0 +1,29 @@
+{
+  "name": "JUST DON'T.",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "ExperimentMessage": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Hud.client.lua": {
+          "$path": "src/client/Hud.client.lua"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Rojo and local Studio files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+.vscode/
+.DS_Store
+Thumbs.db
