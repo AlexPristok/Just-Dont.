@@ -17,12 +17,12 @@ local function makePart(parent, name, size, position, color, material)
 	return part
 end
 
-local function addSign(parent, name, text, position, size)
+local function addSign(parent, name, text, position, size, face)
 	local sign = makePart(parent, name, size, position, Color3.fromRGB(235, 232, 218), Enum.Material.SmoothPlastic)
 	sign.CanCollide = false
 	local gui = Instance.new("SurfaceGui")
 	gui.Name = "WarningLabel"
-	gui.Face = Enum.NormalId.Front
+	gui.Face = face or Enum.NormalId.Front
 	gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud
 	gui.PixelsPerStud = 45
 	gui.Parent = sign
@@ -67,7 +67,7 @@ function WorldBuilder.Build()
 	prompt.MaxActivationDistance = 12
 	prompt.RequiresLineOfSight = false
 	prompt.Parent = button
-	addSign(room, "ButtonWarning", "DO NOT PRESS", origin + Vector3.new(0, 5, -12), Vector3.new(12, 5, 0.35))
+	addSign(room, "ButtonWarning", "DO NOT PRESS", origin + Vector3.new(0, 5, -12), Vector3.new(12, 5, 0.35), Enum.NormalId.Back)
 	addSign(room, "DoorWarning", "DO NOT ENTER", origin + Vector3.new(0, 5, depth / 2 - 0.7), Vector3.new(14, 5, 0.35))
 
 	local spawn = Instance.new("SpawnLocation")

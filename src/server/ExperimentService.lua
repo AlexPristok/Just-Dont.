@@ -6,7 +6,7 @@ local ExperimentService = {}
 
 function ExperimentService.Start(world)
 	local remote = ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("ExperimentMessage")
-	local lastTrigger = 0
+	local lastTrigger = -math.huge
 	local active = false
 	local originalColors = {}
 	for _, light in ipairs(world.Lights) do

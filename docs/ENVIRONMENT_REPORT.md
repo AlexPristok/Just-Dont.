@@ -10,8 +10,8 @@
 | Node.js | Available | `node.exe` and npm are on PATH. |
 | .NET | Available | `dotnet.exe` is on PATH. |
 | Rojo | Not found | `where.exe rojo` returned no executable. |
-| Roblox Studio | Not found | No Studio executable was found on PATH or in Program Files. |
-| Studio MCP | Not connected / unavailable | No Roblox or Studio tools were exposed in available tool inventory. |
+| Roblox Studio | Installed and running (follow-up check) | Found `C:\Program Files\Roblox\Versions\version-f5b76192db064e09\RobloxStudioBeta.exe`; several Studio processes are running. |
+| Studio MCP | Not loaded in this chat | The Roblox Studio plugin is installed, but no Studio tools are exposed in this chat and `codex mcp list` has no `Roblox_Studio` entry. The integration skill says Studio tools load only at chat start. |
 | Meshy MCP | Not connected / unavailable | No Meshy tools were exposed. |
 | Blender | Not found | No Blender executable was found on PATH or in Program Files. |
 | Project synchronization | Not installed | Rojo manifest is prepared; live sync cannot start until Rojo and Studio plugin are installed. |
@@ -27,4 +27,4 @@
 
 ## Current blocker
 
-The local source project is ready, but cannot be run as an actual Roblox place from this environment yet. No claim of Studio execution or runtime verification is made.
+The local source project is ready and Studio is installed, but it cannot be controlled from this chat because the Studio MCP tools did not load. No claim of Studio execution or runtime verification is made. Open a new Codex chat after the Roblox Studio connection is active and continue this project there.
