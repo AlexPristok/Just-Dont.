@@ -2,6 +2,31 @@
   "name": "JUST DON'T.",
   "tree": {
     "$className": "DataModel",
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 64,
+        "StreamingTargetRadius": 384
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Technology": "Future",
+        "LightingStyle": "Realistic",
+        "GlobalShadows": true,
+        "ClockTime": 15.2,
+        "GeographicLatitude": 32,
+        "Brightness": 2.5,
+        "ShadowSoftness": 0.32,
+        "EnvironmentDiffuseScale": 0.48,
+        "EnvironmentSpecularScale": 0.58
+      }
+    },
+    "TextChatService": {
+      "$properties": {
+        "ChatVersion": "TextChatService"
+      }
+    },
     "ReplicatedStorage": {
       "Shared": {
         "$path": "src/shared"
@@ -20,6 +45,9 @@
     },
     "StarterPlayer": {
       "StarterPlayerScripts": {
+        "Audio": { "$path": "src/client/Audio.lua" },
+        "TitleMenu": { "$path": "src/client/TitleMenu.lua" },
+        "Presentation": { "$path": "src/client/Presentation.lua" },
         "Hud.client.lua": {
           "$path": "src/client/Hud.client.lua"
         }

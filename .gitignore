@@ -6,3 +6,8 @@
 .vscode/
 .DS_Store
 Thumbs.db
+
+*.rbxl.lock
+
+# Local project snapshots
+/backups/
